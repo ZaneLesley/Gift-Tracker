@@ -1,6 +1,5 @@
 services:
   frontend-dev:
-    profiles: [ dev ]
     restart: unless-stopped
     build:
       context: ./frontend
